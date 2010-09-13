@@ -1,1 +1,3 @@
 Welcome to the finance-quote wiki!
+
+"Who uses F::Q":http://github.com/pfenwick/finance-quote/wikis/who-uses-financequote
