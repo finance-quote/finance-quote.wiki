@@ -1,1 +1,1 @@
-- the "gnucash project":http://www.gnucash.org/
+* the "gnucash project":http://www.gnucash.org/
