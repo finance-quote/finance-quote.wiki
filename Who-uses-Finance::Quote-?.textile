@@ -1,2 +1,0 @@
-* the "gnucash project":http://www.gnucash.org/
-* the "StockManiac project":http://stockmaniac.sourceforge.net
