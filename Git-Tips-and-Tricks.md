@@ -3,6 +3,7 @@ Notes, tips, and other bits of information that contributors find helpful.
 
 ### Resynchronizing your Finance::Quote Github fork master branch  
 Some contributors prefer to use branches on their fork for working on issues. One way to keep your master branch up to date with the F::Q parent repository is to follow these steps (Linux and OSX). Be sure to replace _<github_id>_ with your own Github username.
+I like using this method over letting GitHub do the synchronization so tags in my repo match the tags in the source repo.
 
     cd ~/tmp
     git clone https://github.com/<github_id>/finance-quote.git
