@@ -8,5 +8,10 @@ Since Finance::Quote is a Perl module, before it can be installed the system mus
 ### Mac OSX
 ### Windows
 
+## Installing Perl
+### Linux
+### Mac OSX
+### Windows
+
 ## Is CPAN Installed
 CPAN is a tool that makes installing Perl modules easier. It will automatically retrieve and install any modules that are prerequisites to module that one is installing. 
