@@ -6,7 +6,39 @@ Since Finance::Quote is a Perl module, before it can be installed the system mus
 Follow the steps for your operating system below to check if Perl is installed. If Perl is installed skip to [Is CPAN Installed](#is-cpan-installed) checking if CPAN is installed.
 
 ### Linux
+At the Linux command line execute "perl -v".
+
+    bash:~$ perl -v
+
+    This is perl 5, version 34, subversion 0 (v5.34.0) built for x86_64-linux-gnu-thread-multi
+    (with 60 registered patches, see perl -V for more detail)
+    
+    Copyright 1987-2021, Larry Wall
+    
+    Perl may be copied only under the terms of either the Artistic License or the
+    GNU General Public License, which may be found in the Perl 5 source kit.
+    
+    Complete documentation for Perl, including FAQ lists, should be found on
+    this system using "man perl" or "perldoc perl".  If you have access to the
+    Internet, point your browser at http://www.perl.org/, the Perl Home Page.
+
 ### Mac OSX
+At the OSX command line execute "perl -v".
+
+    zsh:~% perl -v
+
+    This is perl 5, version 34, subversion 0 (v5.34.0) built for x86_64-linux-gnu-thread-multi
+    (with 60 registered patches, see perl -V for more detail)
+    
+    Copyright 1987-2021, Larry Wall
+    
+    Perl may be copied only under the terms of either the Artistic License or the
+    GNU General Public License, which may be found in the Perl 5 source kit.
+    
+    Complete documentation for Perl, including FAQ lists, should be found on
+    this system using "man perl" or "perldoc perl".  If you have access to the
+    Internet, point your browser at http://www.perl.org/, the Perl Home Page.
+
 ### Windows
 From the Windows command prompt execute "perl -v".
 
@@ -27,6 +59,12 @@ There are a few Windows Perl distributions. But the preferred distribution is St
 
 ## Installing Perl
 ### Linux
+Most users will be installing Perl using the operating system's package management utility. The different distributions (Ubuntu, Rocky, Fedora, etc.) not only have different package management systems, but name their packages differently (similar, but different). To simplify the Finance::Quote installation the steps to install CPAN will be included.
+#### CentOS/RHEL
+#### Debian/Ubuntu - `apt` (`apt-get` on older releases) is the default package management system on Debian and Ubuntu systems.
+* `apt update`
+* `apt -y install perl perl-doc` - On Debian/Ubuntu the CPAN module and `cpan` utility is installed as part of the Perl package.
+
 ### Mac OSX
 ### Windows
 You can download Strawberry Perl from https://strawberryperl.com/.
