@@ -3,6 +3,7 @@
 Since Finance::Quote is a Perl module, before it can be installed the system must have Perl and a few related Perl tools installed.
 
 ## Is Perl Installed
+Follow the steps for your operating system below to check if Perl is installed. If Perl is installed skip to [Is CPAN Installed](#is-cpan-installed) checking if CPAN is installed.
 
 ### Linux
 ### Mac OSX
@@ -23,14 +24,23 @@ There are a few Windows Perl distributions. But the preferred distribution is St
     C:\Users\username>where perl
     C:\Strawberry\perl\bin\perl.exe 
 
-If Perl is installed skip to [Is CPAN Installed](#is-cpan-installed) checking if CPAN is installed.
 
 ## Installing Perl
 ### Linux
 ### Mac OSX
 ### Windows
+You can download Strawberry Perl from https://strawberryperl.com/.
+
+If you are a GnuCash user, their program "Install Online Price Retrieval for GnuCash" will install both Strawberry Perl and the Finance::Quote module. Installation of Perl, Finance::Quote, and all its dependencies may take more than 10 or 15 minutes.
+
+If you are using Perl and Finance::Quote for other projects you will want to download the installer https://github.com/StrawberryPerl/Perl-Dist-Strawberry/releases/download/SP_53822_64bit/strawberry-perl-5.38.2.2-64bit.msi. Once it is downloaded, double-click on the file in Windows Explorer. You will need Administrator privileges to install Strawberry Perl.
+
+The Strawberry Perl installation includes the CPAN module and utility. You can skip to the [Install Finance::Quote](#install-financequote) steps.
 
 ## Is CPAN Installed
 CPAN is a tool that makes installing Perl modules easier. It will automatically retrieve and install any modules that are prerequisites to module that one is installing. 
 
 ## Installing CPAN
+
+## Install Finance::Quote
+
