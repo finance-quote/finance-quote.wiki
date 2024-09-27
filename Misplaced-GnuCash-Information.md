@@ -1,3 +1,17 @@
 # Misplaced GnuCash Information
 
 Here you may find information and tips that perhaps should be on the [GnuCash Wiki](https://wiki.gnucash.org/wiki/GnuCash).
+
+## Bulk changes to Security Source Methods
+The Finance::Quote quote source you use for many securities or funds no longer works. Or perhaps a new Finance::Quote module has been released and you want to start using that one instead of another used for many of your securities. You are looking for alternative for editing each of your securities in GnuCash's security editor.
+
+If you are comfortable with using the command line, it is possible. 
+
+### <span style="color:red">CAUTION!</span>
+Please make backups of your GnuCash data. Done incorrectly the following procedures can corrupt your data and should only be executed by those comfortable with using their computer system's command line.
+
+#### Bulk Source Method Replacement Procedure 1
+Using `xmlstarlet`.
+From its man page:
+"XMLStarlet is a set of command line utilities (tools) which can be used to transform, query, validate, and edit XML documents...".
+It is available for Linux, Windows, and Mac OSX. The GnuCash default data file (`/path/to/foobar.gnucash`) is a gzipped XML file.
