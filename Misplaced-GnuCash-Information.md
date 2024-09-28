@@ -25,4 +25,6 @@ The following steps assume that you have already installed `xmlstarlet` on to yo
 `cd ~/tmp`
 * If the data file is compressed, uncompress the file using `gunzip`. I like to keep the "original" handy.  
 `gunzip --keep --force foobar.gnucash.gz`
-* 
+* Check the copied or uncompressed file using `xmlstarlet`.    
+`xmlstarlet val foobar.gnucash` should output `foobar.gnucash - valid`.
+*
