@@ -16,7 +16,7 @@ From its man page:
 "XMLStarlet is a set of command line utilities (tools) which can be used to transform, query, validate, and edit XML documents...".
 It is available for Linux, Windows, and Mac OSX. The GnuCash default data file (`/path/to/foobar.gnucash`) is an XML file. If "Preferences->General->Files->Compress files" is selected, the file is compressed as well.
 
-The following steps assume that you have already installed `xmlstarlet` on to your computer. For most Linux operating systems, `xmlstarlet` should be available using the OS software package manager (`apt`, `yum`, etc). Windows and Mac users start at [XMLStarlet Command Line XML Toolkit](https://xmlstar.sourceforge.net/). In examples below the GnuCash data file name is `foobar.gnucash`. The examples will also be Linux centric. In this example we are changing all securities using `alpavantage` with `financeapi`.
+The following steps assume that you have already installed `xmlstarlet` on to your computer. For most Linux operating systems, `xmlstarlet` should be available using the OS software package manager (`apt`, `yum`, etc). Windows and Mac users start at [XMLStarlet Command Line XML Toolkit](https://xmlstar.sourceforge.net/). In examples below the GnuCash data file name is `foobar.gnucash`. The examples will also be Linux centric. In this example we are changing all securities using `yahoo_json` with `financeapi`.
 
 * Save your data file and close GnuCash if it is currently open.
 * **IMPORTANT:** Make a backup of your data file. I prefer to make a backup using a different suffix than the "YYYYmmddHHMMSS" GnuCash utilizes. I often save this backup to a location/folder different from what GnuCash uses.
@@ -27,4 +27,5 @@ The following steps assume that you have already installed `xmlstarlet` on to yo
 `gunzip --keep --force foobar.gnucash.gz`
 * Check the copied or uncompressed file using `xmlstarlet`.    
 `xmlstarlet val foobar.gnucash` should output `foobar.gnucash - valid`.
-*
+* There are 5 default commodity name spaces in GnuCash. "FUND", "NASDAQ", "NYSE", "AMEX", and "EUREX". Unfortunately my knowledge of `xmlstarlet` and `XPath` is limited. I do not yet know how to select multiple paths in a single `xmlstarlet` edit (`ed`) command. This also means I do not yet know how to just change the quote source from more than one other quote source at a time.
+* 
