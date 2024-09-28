@@ -14,15 +14,15 @@ Please make backups of your GnuCash data. Done incorrectly the following procedu
 Using `xmlstarlet`.
 From its man page:
 "XMLStarlet is a set of command line utilities (tools) which can be used to transform, query, validate, and edit XML documents...".
-It is available for Linux, Windows, and Mac OSX. The GnuCash default data file (`/path/to/foobar.gnucash`) is a gzipped XML file.
+It is available for Linux, Windows, and Mac OSX. The GnuCash default data file (`/path/to/foobar.gnucash`) is an XML file. If "Preferences->General->Files->Compress files" is selected, the file is compressed as well.
 
 The following steps assume that you have already installed `xmlstarlet` on to your computer. For most Linux operating systems, `xmlstarlet` should be available using the OS software package manager (`apt`, `yum`, etc). Windows and Mac users start at [XMLStarlet Command Line XML Toolkit](https://xmlstar.sourceforge.net/). In examples below the GnuCash data file name is `foobar.gnucash`. The examples will also be Linux centric. In this example we are changing all securities using `alpavantage` with `financeapi`.
 
 * Save your data file and close GnuCash if it is currently open.
 * **IMPORTANT:** Make a backup of your data file. I prefer to make a backup using a different suffix than the "YYYYmmddHHMMSS" GnuCash utilizes. I often save this backup to a location/folder different from what GnuCash uses.
-* Copy the GnuCash data file to a work location and add the suffix `.gz`. For me on Linux and Mac, the work location may be something like `~/tmp/` or `~/work/gnucash/`. Example: `cp -p ~/Documents/foobar.gnucash ~/tmp/foobar.gnucash.gz`.
+* Copy the GnuCash data file to a work location. Add the suffix `.gz` if it is a compressed file. For me on Linux and Mac, the work location may be something like `~/tmp/` or `~/work/gnucash/`. Example: `cp -p ~/Documents/foobar.gnucash ~/tmp/foobar.gnucash.gz`.
 * Change directory to where you copied the data file.    
 `cd ~/tmp`
-* Uncompress the file using `gunzip`. I like to keep the "original" handy.  
+* If the data file is compressed, uncompress the file using `gunzip`. I like to keep the "original" handy.  
 `gunzip --keep --force foobar.gnucash.gz`
 * 
