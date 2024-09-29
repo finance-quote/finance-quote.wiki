@@ -29,7 +29,7 @@ The following steps assume that you have already installed `xmlstarlet` on to yo
 `xmlstarlet val foobar.gnucash` should output `foobar.gnucash - valid`.
 * There are 5 default commodity name spaces in GnuCash. "FUND", "NASDAQ", "NYSE", "AMEX", and "EUREX". Unfortunately my knowledge of `xmlstarlet` and `XPath` is limited. I do not yet know how to select multiple paths in a single `xmlstarlet` edit (`ed`) command. This also means I do not yet know how to just change the quote source from more than one other quote source at a time.
 * The namespace "currency" has a quote source of "currency" and this is **not** to be changed. To change the quote source for all securities except for currencies:    
-`xmlstarlet ed --inplace -u '/gnc-v2/gnc:book/gnc:commodity[cmdty:space!="CURRENCY"]/cmdty:quote_source["yahoo_json"]' -v 'financeapi' foobar.gnucash`
+`xmlstarlet ed -u '/gnc-v2/gnc:book/gnc:commodity[(cmdty:space!="CURRENCY" and cmdty:quote_source="yahoo_json")]/cmdty:quote_source' -v 'financeapi' foobar.gnucash`
 * Or, to change the quote source for only "NASDAQ" stocks:    
-`xmlstarlet ed --inplace -u '/gnc-v2/gnc:book/gnc:commodity[cmdty:space="NASDAQ"]/cmdty:quote_source["yahoo_json"]' -v 'financeapi' foobar.gnucash`
+`xmlstarlet ed --inplace -u '/gnc-v2/gnc:book/gnc:commodity[(cmdty:space="NASDAQ" and cmdty:quote_source="yahoo_json")]/cmdty:quote_source' -v 'financeapi' foobar.gnucash`
 *
