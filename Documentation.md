@@ -24,7 +24,7 @@ There are 7 such methods as of 2024-10-22.
 |canada|AlphaVantage, TMX|
 |europe|ASEGR, BVB, Bourso, Consorsbank, Sinvestor, Stooq, Tradegate, XETRA|
 |india|BSEIndia, NSEIndia|
-|nasdaq|AlphaVantage, FinanceAPI, Fool, GoogleWeb, IEXCloud, MarketWatch, StockData, YahooJSON|
-|nyse|AlphaVantage, FinanceAPI, Fool, GoogleWeb, IEXCloud, MarketWatch, StockData, YahooJSON|
+|nasdaq|AlphaVantage, FinanceAPI, Fool, GoogleWeb, MarketWatch, StockData, YahooJSON|
+|nyse|AlphaVantage, FinanceAPI, Fool, GoogleWeb, MarketWatch, StockData, YahooJSON|
 |ukfunds|FTfunds, MorningstarUK|
-|usa|AlphaVantage, FinanceAPI, Fool, IEXCloud, YahooJSON|
+|usa|AlphaVantage, FinanceAPI, Fool, YahooJSON|
