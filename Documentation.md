@@ -15,4 +15,15 @@ Describe currency rates functionality. Default module/method and how to change t
 Table of individual sources.
 
 ## Multiple or Failover Sources
-Table of multiple sources and current methods that can be utilized for each.
+A failover or multiple source is a method name that is advertised by multiple modules. The built-in failover functionality of Finance::Quote will try the method in each of the modules until one of them results in success.
+
+There are 7 such methods as of 2024-10-22.
+
+| Method | Modules |
+|canada|AlphaVantage, TMX|
+|europe|ASEGR, BVB, Bourso, Consorsbank, Sinvestor, Stooq, Tradegate, XETRA|
+|india|BSEIndia, NSEIndia|
+|nasdaq|AlphaVantage, FinanceAPI, Fool, GoogleWeb, IEXCloud, MarketWatch, StockData, YahooJSON|
+|nyse|AlphaVantage, FinanceAPI, Fool, GoogleWeb, IEXCloud, MarketWatch, StockData, YahooJSON|
+|ukfunds|FTfunds, MorningstarUK|
+|usa|AlphaVantage, FinanceAPI, Fool, IEXCloud, YahooJSON|
