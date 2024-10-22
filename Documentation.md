@@ -20,6 +20,7 @@ A failover or multiple source is a method name that is advertised by multiple mo
 There are 7 such methods as of 2024-10-22.
 
 | Method | Modules |
+| ------ | ------- |
 |canada|AlphaVantage, TMX|
 |europe|ASEGR, BVB, Bourso, Consorsbank, Sinvestor, Stooq, Tradegate, XETRA|
 |india|BSEIndia, NSEIndia|
