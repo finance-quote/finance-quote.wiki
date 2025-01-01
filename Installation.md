@@ -81,4 +81,25 @@ CPAN is a tool that makes installing Perl modules easier. It will automatically 
 ## Installing CPAN
 
 ## Install Finance::Quote
+Typically Finance::Quote is installed using CPAN (`cpan`) or CPANminus (`cpanm`) on the command line.
+On a Linux or Mac system the executable should be in `/usr/bin`, and therefore in a user's or root's PATH.
 
+    cpan Finance::Quote
+    # or
+    cpanm Finance::Quote
+
+On MS Windows sytems with Strawberry Perl installed, the commands should be:
+
+    C:\Strawberry\perl\bin\cpan Finance::Quote
+    # or
+    C:\Strawberry\perl\bin\cpanm Finance::Quote
+
+Installation may take a while as dependencies are also installed, some of which require compiling C/C++ code.
+
+### Linux Install Addendum
+
+While many of the standard Linux distributions (Ubuntu, Debian, Rocky Linux, etc) will have Finance::Quote available in their software repositories, the versions are typically not the current F::Q release and will not work. However, one can save time by installing the repository version. Doing this will also install most, if not all, the dependencies. With the repository version install, use `cpan` or `cpanm` to update Finance::Quote to the current version.
+
+On Ubuntu the package is `libfinance-quote-perl`.
+
+On Rocky Linux, CentOS, and RHEL, the package is
