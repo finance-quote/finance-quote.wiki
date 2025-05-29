@@ -61,7 +61,7 @@ Table of individual sources.
 | YH Finance (FincanceAPI) | financeapi | '''API Key Required''' <ol> <li>Register at https://financeapi.net and</li> <li>Store the key which you got there in <tt>Edit->Preferences</tt> tab <tt>Online Quotes</tt>.</li> </ol> Watch the restrictions of the Free API Key in their pricing info! |
 
 ## Multiple or Failover Sources
-A failover or multiple source is a method name that is advertised by multiple modules. The built-in failover functionality of Finance::Quote will try the method in each of the modules until one of them results in success.
+A failover or multiple source is a method name that is advertised/provided by multiple modules. The built-in failover functionality of Finance::Quote will try the method in each of the modules until one of them results in success.
 
 There are 7 such methods as of 2024-10-22.
 
