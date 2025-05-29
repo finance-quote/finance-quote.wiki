@@ -13,6 +13,7 @@ Describe currency rates functionality. Default module/method and how to change t
 
 ## Individual Sources
 Table of individual sources.
+Updated 2025-05-29
 | GnuCash Name | Finance::Quote Name | URL, Notes |
 | :----------- | :------------------ | :--------- |
 | AlphaVantage | alphavantage | '''API Key Required'''<ol><li>Register at https://www.alphavantage.co/ and</li><li>Store the key which you got there in <tt>Edit->Preferences</tt> tab <tt>Online Quotes</tt>.</li></ol>Watch the restrictions of the Free API Key in their FAQ!|
