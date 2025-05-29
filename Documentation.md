@@ -15,8 +15,7 @@ Describe currency rates functionality. Default module/method and how to change t
 Table of individual sources.
 | GnuCash Name | Finance::Quote Name | URL, Notes |
 | :----------- | :------------------ | :--------- |
-| AlphaVantage | alphavantage | '''API Key Required'''<ol><li>Register at https://www.alphavantage.co/ and</li>
-<li>Store the key which you got there in <tt>Edit->Preferences</tt> tab <tt>Online Quotes</tt>.</li></ol>Watch the restrictions of the Free API Key in their FAQ!|
+| AlphaVantage | alphavantage | '''API Key Required'''<ol><li>Register at https://www.alphavantage.co/ and</li><li>Store the key which you got there in <tt>Edit->Preferences</tt> tab <tt>Online Quotes</tt>.</li></ol>Watch the restrictions of the Free API Key in their FAQ!|
 
 ## Multiple or Failover Sources
 A failover or multiple source is a method name that is advertised by multiple modules. The built-in failover functionality of Finance::Quote will try the method in each of the modules until one of them results in success.
