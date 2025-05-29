@@ -16,6 +16,49 @@ Table of individual sources.
 | GnuCash Name | Finance::Quote Name | URL, Notes |
 | :----------- | :------------------ | :--------- |
 | AlphaVantage | alphavantage | '''API Key Required'''<ol><li>Register at https://www.alphavantage.co/ and</li><li>Store the key which you got there in <tt>Edit->Preferences</tt> tab <tt>Online Quotes</tt>.</li></ol>Watch the restrictions of the Free API Key in their FAQ!|
+| Amsterdam Euronext eXchange, NL | aex | https://live.euronext.com includes former sources AEX-“Futures” and -“Options” | Association of Mutual Funds In India, IN | amfiindia | https://www.amfiindia.com |
+| Athens Stock Exchange, GR | asegr | https://www.athexgroup.gr |
+| Australian Stock Exchange, AU | asx | https://www.asx.com.au Requires at least F::Q 1.41 to get quotes for stocks starting with 'X', like “XRO”, which are not indices. |
+| Bloomberg | bloomberg | https://www.bloomberg.com |
+| Italian Stock Exchange, IT | borsa_italiana | https://www.borsaitaliana.it |
+| BSE India (formerly known as Bombay Stock Exchange Ltd.), IN | bseindia | https://www.bseindia.com |
+| Bucharest Stock Exchange, RO | bvb or tradeville | https://www.bvb.ro |
+| Colombo Stock Exchange, LK | cse | https://www.cse.lk |
+| comdirect, DE | comdirect | https://www.comdirect.de |
+| Consors Bank, DE | consorsbank | https://www.consorsbank.de |
+| Deka Investments, DE | deka | https://www.deka.de |
+| Financial Times Funds service, GB | ftfunds | https://funds.ft.com |
+| Finanzpartner, DE | finanzpartner | https://www.finanzpartner.de |
+| FondsWeb, DE | fondsweb | https://www.fondsweb.com |
+| GoldMoney precious metals | goldmoney | https://www.goldmoney.com |
+| Google Web, US Stocks | googleweb or bats | https://www.google.com/finance |
+| MarketWatch | marketwatch | https://www.marketwatch.com |
+| Morningstar, CH | morningstarch | https://www.morningstar.ch |
+| Morningstar, GB | morningstaruk or mstaruk | https://morningstar.co.uk |
+| Morningstar, JP | morningstarjp | https://www.morningstar.co.jp |
+| Motley Fool, US | fool | https://www.fool.com |
+| New Zealand stock eXchange, NZ | nzx | https://www.nzx.com |
+| NSE (National Stock Exchange), IN | nseindia | https://www.nseindia.com |
+| OnVista, DE | onvista | https://www.onvista.de |
+| Paris Stock Exchange/Boursorama, FR | bourso | https://www.boursorama.com |
+| S-Investor, DE | sinvestor | https://web.s-investor.de |
+| Sharenet, ZA | za | https://www.sharenet.co.za |
+| SIX Swiss Exchange, CH | six | https://www.six-group.com includes former sources sixfunds and sixshares |
+| StockData | stockdata | '''API Key Required''' <ol> <li>Register at https://www.stockdata.org and</li> <li>Export the key as <code>STOCKDATA_API_KEY</code> environment variable before starting GnuCash.</li> </ol> Watch the restrictions of the Free API Key in their pricing info! |
+| Stooq, PL | stooq | https://stooq.com |
+| T. Rowe Price, US | troweprice or troweprice_direct | https://www.troweprice.com |
+| Tesouro Direto bonds, BR | tesouro_direto | https://www.tesourodireto.com.br |
+| TIAA-CREF, US | tiaacref | https://www.tiaa-cref.org |
+| Toronto Stock eXchange, CA | tsx or tmx | https://money.tmx.com |
+| Tradegate, DE | tradegate | Part of https://web.s-investor.de |
+| Treasury Direct bonds, US | treasurydirect | https://www.treasurydirect.gov |
+| Twelve Data | twelvedata | '''API Key Required''' <ol> <li>Register at https://twelvedata.com and</li> <li>Export the key as <code>TWELVEDATA_API_KEY</code> environment variable before starting GnuCash.</li> </ol> Watch the restrictions of the Free API Key in their pricing info! |
+| Union Investment, DE | unionfunds | https://www.union-invest.de |
+| US Govt. Thrift Savings Plan, US | tsp | https://www.tsp.gov |
+| XETRA, DE | xetra | Part of https://web.s-investor.de |
+| Yahoo as JSON, US | yahoo_json | https://finance.yahoo.com/  through &quot;JavaScript Object Notation&quot; (query1/v7) |
+| Yahoo, US | yahooweb | https://finance.yahoo.com/  through &quot;JavaScript Object Notation&quot; (query2/v1) |
+| YH Finance (FincanceAPI) | financeapi | '''API Key Required''' <ol> <li>Register at https://financeapi.net and</li> <li>Store the key which you got there in <tt>Edit->Preferences</tt> tab <tt>Online Quotes</tt>.</li> </ol> Watch the restrictions of the Free API Key in their pricing info! |
 
 ## Multiple or Failover Sources
 A failover or multiple source is a method name that is advertised by multiple modules. The built-in failover functionality of Finance::Quote will try the method in each of the modules until one of them results in success.
