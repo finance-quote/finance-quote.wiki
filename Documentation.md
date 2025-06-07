@@ -24,6 +24,7 @@ Updated 2025-05-29
 | Italian Stock Exchange, IT | borsa_italiana | https://www.borsaitaliana.it |
 | BSE India (formerly known as Bombay Stock Exchange Ltd.), IN | bseindia | https://www.bseindia.com |
 | Bucharest Stock Exchange, RO | bvb or tradeville | https://www.bvb.ro |
+| China Merchants Bank, CN | cmbchina or cmb | https://english.cmbchina.com/ or https://cmbchina.com/ |
 | Colombo Stock Exchange, LK | cse | https://www.cse.lk |
 | comdirect, DE | comdirect | https://www.comdirect.de |
 | Consors Bank, DE | consorsbank | https://www.consorsbank.de |
