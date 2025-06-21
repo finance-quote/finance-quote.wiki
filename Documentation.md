@@ -20,7 +20,6 @@ Updated 2025-05-29
 | Amsterdam Euronext eXchange, NL | aex | https://live.euronext.com includes former sources AEX-“Futures” and -“Options” | Association of Mutual Funds In India, IN | amfiindia | https://www.amfiindia.com |
 | Athens Stock Exchange, GR | asegr | https://www.athexgroup.gr |
 | Australian Stock Exchange, AU | asx | https://www.asx.com.au Requires at least F::Q 1.41 to get quotes for stocks starting with 'X', like “XRO”, which are not indices. |
-| Bloomberg | bloomberg | https://www.bloomberg.com |
 | Italian Stock Exchange, IT | borsa_italiana | https://www.borsaitaliana.it |
 | BSE India (formerly known as Bombay Stock Exchange Ltd.), IN | bseindia | https://www.bseindia.com |
 | Bucharest Stock Exchange, RO | bvb or tradeville | https://www.bvb.ro |
@@ -48,9 +47,7 @@ Updated 2025-05-29
 | SIX Swiss Exchange, CH | six | https://www.six-group.com includes former sources sixfunds and sixshares |
 | StockData | stockdata | '''API Key Required''' <ol> <li>Register at https://www.stockdata.org and</li> <li>Export the key as <code>STOCKDATA_API_KEY</code> environment variable before starting GnuCash.</li> </ol> Watch the restrictions of the Free API Key in their pricing info! |
 | Stooq, PL | stooq | https://stooq.com |
-| T. Rowe Price, US | troweprice or troweprice_direct | https://www.troweprice.com |
 | Tesouro Direto bonds, BR | tesouro_direto | https://www.tesourodireto.com.br |
-| TIAA-CREF, US | tiaacref | https://www.tiaa-cref.org |
 | Toronto Stock eXchange, CA | tsx or tmx | https://money.tmx.com |
 | Tradegate, DE | tradegate | Part of https://web.s-investor.de |
 | Treasury Direct bonds, US | treasurydirect | https://www.treasurydirect.gov |
