@@ -47,6 +47,7 @@ Updated 2025-05-29
 | SIX Swiss Exchange, CH | six | https://www.six-group.com includes former sources sixfunds and sixshares |
 | StockData | stockdata | '''API Key Required''' <ol> <li>Register at https://www.stockdata.org and</li> <li>Export the key as <code>STOCKDATA_API_KEY</code> environment variable before starting GnuCash.</li> </ol> Watch the restrictions of the Free API Key in their pricing info! |
 | Stooq, PL | stooq | https://stooq.com |
+| Swiss Fund Data AG, CH | swissfunddata | https://swissfunddata.ch/<br>Obtains quotes for CH Unit Trusts<br>Use ISIN |
 | Tesouro Direto bonds, BR | tesouro_direto | https://www.tesourodireto.com.br |
 | Toronto Stock eXchange, CA | tsx or tmx | https://money.tmx.com |
 | Tradegate, DE | tradegate | Part of https://web.s-investor.de |
