@@ -53,6 +53,7 @@ Updated 2025-05-29
 | Treasury Direct bonds, US | treasurydirect | https://www.treasurydirect.gov |
 | Twelve Data | twelvedata | '''API Key Required''' <ol> <li>Register at https://twelvedata.com and</li> <li>Export the key as <code>TWELVEDATA_API_KEY</code> environment variable before starting GnuCash.</li> </ol> Watch the restrictions of the Free API Key in their pricing info! |
 | Union Investment, DE | unionfunds | https://www.union-invest.de |
+| US Savings Bonds, US | usbonds | http://www.treasurydirect.gov/BC/SBCPrice - Savings Bond Calculator <br/> Symbol Format - SS-DDDDD-YYYY-MM <br/> <ul> <li>SS    = series (EE, E, or I)</li> <li>DDDDD = denomination</li> <li>YYYY  = year issued</li> <li>MM    = month issued</li> </ul>Example: EE-50-2022-05|
 | US Govt. Thrift Savings Plan, US | tsp | https://www.tsp.gov |
 | XETRA, DE | xetra | Part of https://web.s-investor.de |
 | Yahoo as JSON, US | yahoo_json | https://finance.yahoo.com/  through &quot;JavaScript Object Notation&quot; (query1/v7) |
