@@ -17,7 +17,7 @@ Updated 2025-05-29
 | GnuCash Name | Finance::Quote Name | URL, Notes |
 | :----------- | :------------------ | :--------- |
 | AlphaVantage | alphavantage | '''API Key Required'''<ol><li>Register at https://www.alphavantage.co/ and</li><li>Store the key which you got there in <tt>Edit->Preferences</tt> tab <tt>Online Quotes</tt>.</li></ol>Watch the restrictions of the Free API Key in their FAQ!|
-| Amsterdam Euronext eXchange, NL | aex | https://live.euronext.com includes former sources AEX-“Futures” and -“Options” | Association of Mutual Funds In India, IN | amfiindia | https://www.amfiindia.com |
+| Association of Mutual Funds In India, IN | amfiindia | https://www.amfiindia.com |
 | Athens Stock Exchange, GR | asegr | https://www.athexgroup.gr |
 | Australian Stock Exchange, AU | asx | https://www.asx.com.au Requires at least F::Q 1.41 to get quotes for stocks starting with 'X', like “XRO”, which are not indices. |
 | Italian Stock Exchange, IT | borsa_italiana | https://www.borsaitaliana.it |
