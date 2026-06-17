@@ -29,6 +29,7 @@ Updated 2025-05-29
 | Deka Investments, DE | deka | https://www.deka.de |
 | Financial Times Funds service, GB | ftfunds | https://funds.ft.com |
 | Finanzpartner, DE | finanzpartner | https://www.finanzpartner.de |
+| Finnhub, US | finnhub | '''API Key Required''' <ol> <li>Register at https://finnhub.io and</li> <li>Export the key as <code>FINNHUB_API_KEY</code> environment variable before starting GnuCash.</li> </ol> |
 | FondsWeb, DE | fondsweb | https://www.fondsweb.com |
 | GoldMoney precious metals | goldmoney | https://www.goldmoney.com |
 | Google Web, US Stocks | googleweb or bats | https://www.google.com/finance |
@@ -70,10 +71,10 @@ There are 7 such methods as of 2024-10-22.
 |canada|AlphaVantage, TMX|
 |europe|ASEGR, BVB, Bourso, Consorsbank, Sinvestor, Stooq, Tradegate, XETRA|
 |india|BSEIndia, NSEIndia|
-|nasdaq|AlphaVantage, FinanceAPI, Fool, GoogleWeb, MarketWatch, StockData, YahooJSON|
-|nyse|AlphaVantage, FinanceAPI, Fool, GoogleWeb, MarketWatch, StockData, YahooJSON|
+|nasdaq|AlphaVantage, FinanceAPI, Finnhub, Fool, GoogleWeb, MarketWatch, StockData, YahooJSON|
+|nyse|AlphaVantage, FinanceAPI, Finnhub, Fool, GoogleWeb, MarketWatch, StockData, YahooJSON|
 |ukfunds|FTfunds, MorningstarUK|
-|usa|AlphaVantage, FinanceAPI, Fool, YahooJSON|
+|usa|AlphaVantage, FinanceAPI, Finnhub, Fool, YahooJSON|
 
 ## API Keys/Tokens
 Some of the sources require the user to have an API key, sometimes called a token, to be able to retrieve data. Acquiring a key typically requires the user to create an account on the provider's website. While the sources utilizing API keys are more stable than others, the free/basic keys are limited to the number of requests per day or month. This could be problematic for users that want to get pricing for large numbers of securities or funds.
@@ -84,6 +85,7 @@ Current API Keys - 2025-05-30
 | ALPHAVANTAGE_API_KEY | Securities and Currency | 25/Day | https://www.alphavantage.co/ |
 | CURRENCYFREAKS_API_KEY | Currency | 1000/Month | https://currencyfreaks.com/ |
 | FINANCEAPI_API_KEY | Securities and Currency | 100/Day | https://financeapi.net/ |
+| FINNHUB_API_KEY | Securities | 60 per minute | https://finnhub.io/ |
 | FIXER_API_KEY | Currency | 100/Day | https://fixer.io/ |
 | OPENEXCHANGE_API_KEY | Currency | 1000/Month | https://openexchangerates.org/ |
 | STOCKDATA_API_KEY | Securities | 100/Day | https://www.stockdata.org/ |
