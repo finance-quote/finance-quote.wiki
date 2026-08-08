@@ -35,7 +35,6 @@ Updated 2025-05-29
 | Google Web, US Stocks | googleweb or bats | https://www.google.com/finance |
 | MarketWatch | marketwatch | https://www.marketwatch.com |
 | Morningstar, CH | morningstarch | https://www.morningstar.ch |
-| Morningstar, GB | morningstaruk or mstaruk | https://morningstar.co.uk |
 | Morningstar, JP | morningstarjp | https://www.morningstar.co.jp |
 | Motley Fool, US | fool | https://www.fool.com |
 | New Zealand stock eXchange, NZ | nzx | https://www.nzx.com |
@@ -73,7 +72,7 @@ There are 7 such methods as of 2024-10-22.
 |india|BSEIndia, NSEIndia|
 |nasdaq|AlphaVantage, FinanceAPI, Finnhub, Fool, GoogleWeb, MarketWatch, StockData, YahooJSON|
 |nyse|AlphaVantage, FinanceAPI, Finnhub, Fool, GoogleWeb, MarketWatch, StockData, YahooJSON|
-|ukfunds|FTfunds, MorningstarUK|
+|ukfunds|FTfunds|
 |usa|AlphaVantage, FinanceAPI, Finnhub, Fool, YahooJSON|
 
 ## API Keys/Tokens
