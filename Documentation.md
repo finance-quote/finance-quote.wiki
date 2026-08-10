@@ -34,7 +34,6 @@ Updated 2025-05-29
 | GoldMoney precious metals | goldmoney | https://www.goldmoney.com |
 | Google Web, US Stocks | googleweb or bats | https://www.google.com/finance |
 | MarketWatch | marketwatch | https://www.marketwatch.com |
-| Morningstar, CH | morningstarch | https://www.morningstar.ch |
 | Morningstar, JP | morningstarjp | https://www.morningstar.co.jp |
 | Motley Fool, US | fool | https://www.fool.com |
 | New Zealand stock eXchange, NZ | nzx | https://www.nzx.com |
