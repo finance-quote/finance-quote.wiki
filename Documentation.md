@@ -37,6 +37,7 @@ Updated 2025-05-29
 | Morningstar, JP | morningstarjp | https://www.morningstar.co.jp |
 | Motley Fool, US | fool | https://www.fool.com |
 | New Zealand stock eXchange, NZ | nzx | https://www.nzx.com |
+| National Pension Scheme, IN | npsnav | https://npsnav.in |
 | NSE (National Stock Exchange), IN | nseindia | https://www.nseindia.com |
 | OnVista, DE | onvista | https://www.onvista.de |
 | Paris Stock Exchange/Boursorama, FR | bourso | https://www.boursorama.com |
