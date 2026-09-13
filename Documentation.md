@@ -69,7 +69,7 @@ There are 8 such methods as of 2026-09-08.
 | ------ | ------- |
 |canada|AlphaVantage, TMX|
 |europe|ASEGR, BVB, Bourso, Consorsbank, Sinvestor, Stooq, Tradegate, XETRA|
-|germany| Consorsbank, Deka, Finanzpartner|
+|germany|Comdirect, Consorsbank, Deka, Finanzpartner|
 |india|BSEIndia, NSEIndia|
 |nasdaq|AlphaVantage, FinanceAPI, Finnhub, Fool, GoogleWeb, MarketWatch, StockData, YahooJSON|
 |nyse|AlphaVantage, FinanceAPI, Finnhub, Fool, GoogleWeb, MarketWatch, StockData, YahooJSON|
