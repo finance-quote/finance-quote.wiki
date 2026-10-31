@@ -82,6 +82,7 @@ Some of the sources require the user to have an API key, sometimes called a toke
 Current API Keys - 2025-05-30
 | Key-Token Name | Usage | Basic Key Limit | Website |
 | :------------- | :---- | :-------------- | :------ |
+| ALLRATESTODAY_API_KEY | Currency | TBD - There is a lifetime limit | https://allratestoday.com/api/open/latest/ |
 | ALPHAVANTAGE_API_KEY | Securities and Currency | 25/Day | https://www.alphavantage.co/ |
 | CURRENCYFREAKS_API_KEY | Currency | 1000/Month | https://currencyfreaks.com/ |
 | FINANCEAPI_API_KEY | Securities and Currency | 100/Day | https://financeapi.net/ |
